@@ -1,0 +1,1 @@
+var e=e=>document.querySelector(e),t=e=>[...document.querySelectorAll(e)],n=(e,t=0,n=1)=>Math.min(n,Math.max(t,e)),r=(e,t,n)=>e+(t-e)*n,i=e=>e*e*(3-2*e);export{r as a,i,t as n,n as r,e as t};

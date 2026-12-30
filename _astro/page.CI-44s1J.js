@@ -1,0 +1,1 @@
+import{t}from"./lenis.E_gFD8_G.js";import{i as e}from"./util.BOk-roDN.js";document.documentElement.classList.add(`go`),document.documentElement.classList.contains(`still`)||new t({duration:1.2,autoRaf:!0,anchors:{duration:2.4,easing:e}});
